@@ -65,7 +65,7 @@ jobs:
           # 10.3.4 has bug ACNA-4397 where `aio plugins:install` throws
           # "opts.getPluginsList is not a function"; 11.x fixes it.
           # renovate: datasource=npm depName=@adobe/aio-cli
-          version: 11.2.0
+          version: 12.0.0
 
       - name: Install Cloud Manager plugin
         run: aio plugins:install @adobe/aio-cli-plugin-cloudmanager
