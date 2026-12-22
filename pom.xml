@@ -45,7 +45,7 @@
     <bnd.version>7.5.0</bnd.version>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
-    <aem.sdk.api>2026.11.29643.20261114T000343Z-261000</aem.sdk.api>
+    <aem.sdk.api>2026.12.30337.20261217T152825Z-261200</aem.sdk.api>
     <aemanalyser.version>1.7.12</aemanalyser.version>
     <componentGroupName>bisswanger</componentGroupName>
   </properties>
